@@ -11,10 +11,10 @@ Outside of work, I'm a dad, a reader, and when time allows, a gamer.
 I [write](https://yrizos.com/writing/) about software, the teams that build it, and the small fixes that keep both on track:
 
 <!-- BLOG-POST-LIST:START -->
+- [The Toilet Principle](https://yrizos.com/writing/the-toilet-principle/), Nov 30 2026
 - [Turn the Ship Around!](https://yrizos.com/writing/turn-the-ship-around/), Aug 12 2026
 - [The Job Before the Job](https://yrizos.com/writing/the-job-before-the-job/), Jun 22 2026
 - [Leadership Micro Katas](https://yrizos.com/writing/leadership-micro-katas/), Apr 27 2026
-- [One Bloody Character](https://yrizos.com/writing/one-bloody-character/), Apr 15 2026
 
 <!-- BLOG-POST-LIST:END -->
 
