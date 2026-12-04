@@ -27,11 +27,10 @@ The week according to my editor, tracked by [WakaTime](https://wakatime.com/@yri
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown      18 hrs 46 mins        ███████████▓░░░░░░░░░░░░░   46.42 %
-TypeScript    4 hrs 46 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.80 %
-SCSS          4 hrs 25 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.94 %
-Python        2 hrs 33 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.32 %
-JavaScript    1 hr 39 mins          █░░░░░░░░░░░░░░░░░░░░░░░░   04.08 %
+Markdown      18 hrs 43 mins        ███████████░░░░░░░░░░░░░░   43.59 %
+SCSS          6 hrs 40 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.55 %
+TypeScript    4 hrs 47 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   11.15 %
+Python        2 hrs 31 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.89 %
 ```
 
 <!--END_SECTION:waka-->
