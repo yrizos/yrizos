@@ -27,11 +27,11 @@ The week according to my editor, tracked by [WakaTime](https://wakatime.com/@yri
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown     28 hrs 13 mins        ██████████████████████░░░   88.20 %
-SQL          1 hr 2 mins           ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.27 %
-Text         54 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.84 %
-PHP          30 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.56 %
-YAML         24 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.27 %
+Markdown     35 hrs 1 min          ██████████████████████▒░░   89.60 %
+Text         1 hr 14 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.16 %
+SQL          53 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.26 %
+YAML         44 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.91 %
+PHP          30 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.28 %
 ```
 
 <!--END_SECTION:waka-->
