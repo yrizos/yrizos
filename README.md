@@ -27,7 +27,7 @@ The week according to my editor, tracked by [WakaTime](https://wakatime.com/@yri
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown     36 hrs 37 mins        ██████████████████████▓░░   90.22 %
+Markdown     36 hrs 34 mins        ██████████████████████▓░░   90.22 %
 Text         1 hr 15 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.09 %
 SQL          53 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.18 %
 YAML         44 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.84 %
