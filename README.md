@@ -33,7 +33,7 @@ No activity tracked
 <!--END_SECTION:waka-->
 
 <!-- MARKDOWN-QUIP:START -->
-I guess we are all Markdown engineers these days.
+A week free of Markdown is a good week.
 <!-- MARKDOWN-QUIP:END -->
 
 ## Commits to Practice
