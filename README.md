@@ -27,9 +27,7 @@ The week according to my editor, tracked by [WakaTime](https://wakatime.com/@yri
 <!--START_SECTION:waka-->
 
 ```txt
-Text       27 mins               █████████████▓░░░░░░░░░░░   54.74 %
-PHP        17 mins               █████████░░░░░░░░░░░░░░░░   35.66 %
-Markdown   4 mins                ██▒░░░░░░░░░░░░░░░░░░░░░░   09.24 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
